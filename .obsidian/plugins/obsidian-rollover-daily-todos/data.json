@@ -1,0 +1,8 @@
+{
+  "templateHeading": "### Today's intent",
+  "deleteOnComplete": true,
+  "removeEmptyTodos": true,
+  "rolloverChildren": true,
+  "rolloverOnFileCreate": true,
+  "doneStatusMarkers": "xX-b?i!"
+}

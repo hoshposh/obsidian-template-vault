@@ -1,0 +1,251 @@
+{
+  "main": {
+    "id": "596113c32d34f417",
+    "type": "split",
+    "children": [
+      {
+        "id": "1f9069367faa3fab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9ecc1ec7994ffbd9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fc535a0f83e73176",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc06d46dced9af2a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "995e5ed4ea8313f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2682a5bbdab7db75",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "990c6a7adbb15dc4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2493037e126c751a",
+    "type": "split",
+    "children": [
+      {
+        "id": "c474a581ae29173c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fedcb965fc033c8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b7b34adea4df8268",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8a75239b7cdcf812",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5755e6e20222d1bc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a274dc4b1e247c02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-ghost",
+              "title": "outline"
+            }
+          },
+          {
+            "id": "efe64bda3a8a26aa",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "7b7ba4a360e6bcfb",
+            "type": "leaf",
+            "state": {
+              "type": "journal-calendar",
+              "state": {},
+              "icon": "calendar-days",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "markdown-importer:Open format converter": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "9ecc1ec7994ffbd9",
+  "lastOpenFiles": [
+    "TIL/README.md",
+    "Ideas/To try.md",
+    "Ideas/Projects to do.md",
+    "2. Areas/Personal development/Personal SAAS training plan.md",
+    "2. Areas/Personal development/Introduction - Who am I.md",
+    "2. Areas/Innovation/Grafana dashboard monitoring Jenkins.md",
+    "2. Areas/Innovation/Temporal - Durable Workflows.md",
+    "templates/til/til-template.md",
+    "Meetings/2025-04-22 - Jenkins to Gitlab Migration.md",
+    "Scratch/4.2-osp-install-password-supplier-classes.md",
+    "Scratch/kanban-notes/Add gitlab support to GW fetch.md",
+    "Scratch/Excalidraw/design - sensitive data migration utility 2024-05-13 14.49.12.excalidraw.md",
+    "templates/work/template-itls-registration.md",
+    "templates/work/template-hr-recognition.md",
+    "templates/meetings/generic-meeting.md",
+    "templates/PRs/ghe-pr-template.md",
+    "templates/daily-notes/daily-note-template.md",
+    "templates/meetings/daily-standup-template.md",
+    "templates/defects/story-template.md",
+    "templates/defects/kanban-template.md",
+    "templates/defects/issue-template.md",
+    "daily-notes/2026/03/18/2026-03-18.md",
+    "daily-notes/2026/03/17/2026-03-17.md",
+    "daily-notes/2026/03/18",
+    "daily-notes/2026/03/16/2026-03-16.md",
+    "daily-notes/2026/03/17",
+    "daily-notes/2025/11/21/2025-11-21.md",
+    "daily-notes/2026/03/13/2026-03-13.md",
+    "daily-notes/2026/03/16",
+    "daily-notes/2026/03/13",
+    "daily-notes/2026/03/12",
+    "daily-notes/2026/03/11",
+    "daily-notes/2026/03/10",
+    "daily-notes/2026/03/09",
+    "daily-notes/2026/03/06",
+    "daily-notes/2026/03/05",
+    "dendron-stuff/assets/images/logo_small.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_3_image_0.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_0_image_0.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_4_image_0.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_2_image_2.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_2_image_0.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_1_image_0.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_0_image_1.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_1_image_2.png",
+    "Scratch/attachments/SCIM_Streaming_Source_Configuration/assets/SCIM_Streaming_Source_Configuration_1_image_4.png"
+  ]
+}

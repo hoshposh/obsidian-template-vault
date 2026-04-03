@@ -1,0 +1,12 @@
+{
+  "cssTheme": "Things",
+  "baseFontSizeAction": true,
+  "textFontFamily": "Arial",
+  "interfaceFontFamily": "Verdana,Baskerville",
+  "accentColor": "#346ad5",
+  "theme": "obsidian",
+  "baseFontSize": 17,
+  "enabledCssSnippets": [
+    "custom-admonitions.d16659"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "shimmering-focus@@show-close-buttons": true,
+  "shimmering-focus@@show-sidebar-toggle-buttons": true,
+  "shimmering-focus@@show-tab-list-button": true,
+  "shimmering-focus@@show-new-tab-button": true,
+  "shimmering-focus@@show-ribbon": true,
+  "shimmering-focus@@show-sidebar-header-buttons": false,
+  "shimmering-focus@@show-search-pane-suggestions": true,
+  "shimmering-focus@@hide-attachment-folders": false,
+  "shimmering-focus@@blockquotes-left-aligned": true
+}
