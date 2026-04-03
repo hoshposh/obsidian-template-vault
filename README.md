@@ -1,6 +1,6 @@
 # Obsidian Template Vault
 
-This is a template vault for Obsidian, designed to provide a structured starting point. It includes a variety of folders and files to help organize notes, projects, and resources effectively. The vault is intended to be a flexible framework that can be customized to fit individual needs and workflows.
+This is a template vault for [Obsidian](https://obsidian.md/), designed to provide a structured starting point. It includes a variety of folders and files to help organize notes, projects, and resources effectively. The vault is intended to be a flexible framework that can be customized to fit individual needs and workflows.
 
 ## Usage instructions
 
